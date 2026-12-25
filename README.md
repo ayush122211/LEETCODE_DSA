@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0205-isomorphic-strings) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0078-subsets) |
@@ -396,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0022-generate-parentheses) |
 ## Binary Indexed Tree
 |  |
 | ------- |
