@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0204-count-primes) |
 | [0447-number-of-boomerangs](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0447-number-of-boomerangs) |
 | [0633-sum-of-square-numbers](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayush122211/LEETCODE_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/ayush122211/LEETCODE_DSA/tree/master/1512-number-of-good-pairs) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0090-subsets-ii) |
 | [0461-hamming-distance](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ayush122211/LEETCODE_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayush122211/LEETCODE_DSA/tree/master/2206-divide-array-into-equal-pairs) |
 ## Matrix
@@ -487,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -494,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
