@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/ayush122211/LEETCODE_DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/ayush122211/LEETCODE_DSA/tree/master/3895-count-digit-appearances) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/ayush122211/LEETCODE_DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayush122211/LEETCODE_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/ayush122211/LEETCODE_DSA/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Divide and Conquer
 |  |
@@ -475,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/ayush122211/LEETCODE_DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayush122211/LEETCODE_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
