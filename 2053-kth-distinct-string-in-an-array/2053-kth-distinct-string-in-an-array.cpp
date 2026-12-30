@@ -12,7 +12,7 @@ public:
                 count ++;
             } 
             if( count ==k){   
-            ans=arr[i];
+             return arr[i];
             break;
             }
          }
