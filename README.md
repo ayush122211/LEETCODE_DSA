@@ -528,4 +528,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ayush122211/LEETCODE_DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ayush122211/LEETCODE_DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
